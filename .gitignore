@@ -1,0 +1,7 @@
+**/node_modules/
+**/test-results/
+**/playwright-report/
+**/blob-report/
+**/playwright/.cache/
+test Playwright/.playwright-mcp/
+test Playwright/tests/plan-path-note.tmp
